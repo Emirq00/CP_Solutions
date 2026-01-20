@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1718143416 source:c:\users\100077890\desktop\cpcfi\martes\problema b\main.cpp
+	<iostream>
+	<vector>
+	<algorithm>
+
